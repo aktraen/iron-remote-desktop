@@ -331,7 +331,8 @@ export declare interface UserInteraction {
     saveRemoteClipboardData(): Promise<void>;
     sendClipboardData(): Promise<void>;
     pasteClipboardText(text: string): Promise<void>;
-    invokeExtension(ext: Extension): void;
+    /** Runs a session extension and returns its result (`undefined` before the session exists). */
+    invokeExtension(ext: Extension): unknown;
     /**
      * Enable file transfer support. Must be called before connect().
      * The provider becomes active after connect() resolves.
