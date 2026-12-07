@@ -8,8 +8,8 @@
         "Zacharia Ellaham",
         "Alexandr Yusuk"
     ],
-    "description": "Backend-agnostic Web Component for remote desktop protocols — aktraen fork: rebased on Devolutions master 2026-09 (direct put_image_data canvas, SIMD-ready decode) + wheel-event quantization into WHEEL_DELTA notches (Guacamole heuristic; fixes remote-scroll amplification) + the Guacamole keyboard port, French guest pin, and prior clipboard/resize fixes + live resize: fit (never stretch) while the guest reflows, paced Display Control requests, dynamicresizemax + RemoteApp external input: sendPointerMove/Button, sendWheel, sendKeyboardEvent, syncInputState, releaseAllInputs, onCursorStyleCallback and renderCanvas drive the session from host surfaces",
-    "version": "0.11.0-aktraen.20",
+    "description": "Backend-agnostic Web Component for remote desktop protocols — aktraen fork: rebased on Devolutions master 2026-09 (direct put_image_data canvas, SIMD-ready decode) + wheel-event quantization into WHEEL_DELTA notches (Guacamole heuristic; fixes remote-scroll amplification) + the Guacamole keyboard port, French guest pin, and prior clipboard/resize fixes + live resize: fit (never stretch) while the guest reflows, paced Display Control requests, dynamicresizemax + RemoteApp external input: sendPointerMove/Button, sendWheel, sendKeyboardEvent, syncInputState, releaseAllInputs, onCursorStyleCallback and renderCanvas drive the session from host surfaces + rebuilt with the phone-session RDP backend (no component change)",
+    "version": "0.11.0-aktraen.21",
     "repository": {
         "type": "git",
         "url": "git+https://github.com/aktraen/IronRDP.git"
